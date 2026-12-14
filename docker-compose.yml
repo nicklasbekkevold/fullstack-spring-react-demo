@@ -1,18 +1,22 @@
 services:
-  spring-boot-app:
+  backend:
     build:
       context: backend
       additional_contexts:
         git-dir: ./.git
+    image: spring-boot-app:latest
+    container_name: spring-boot-app
     ports:
       - "8080:8080"
     environment:
       TZ: "Europe/Oslo"
     restart: unless-stopped
 
-  react-app:
+  frontend:
     build:
       context: frontend
+    image: react-app:latest
+    container_name: react-app
     ports:
       - "3000:8080"
     restart: unless-stopped
