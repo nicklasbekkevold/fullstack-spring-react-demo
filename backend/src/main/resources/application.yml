@@ -15,10 +15,6 @@ spring:
     hibernate:
       ddl-auto: validate
     show-sql: true
-    properties:
-      hibernate:
-        type:
-          preferred_uuid_jdbc_type: CHAR
 
 management:
   endpoints:
