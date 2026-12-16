@@ -2,6 +2,7 @@ databaseChangeLog:
   - changeSet:
       id: 20261005-seed-initial-data
       author: nicklasbekkevold
+      contextFilter: "!test"
       changes:
         # --- Seed Roles ---
         - insert:
